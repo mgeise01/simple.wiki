@@ -1,0 +1,8 @@
+# Air Fryer cheat sheet
+
+| Item | Temp |	Time | Flip | PreHeat |
+|-------------------------|-----|------|----|--------|
+| Meatballs | 380 | 10 | Y | Y |
+| Wings | 380 | 15 | Y | Y |
+| Bibigo bulgogi dumplings | 350 | 10-12 | Y | N |
+| Potato | 360 | 16-20 | Y | Y | Y |
