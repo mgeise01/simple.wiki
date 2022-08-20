@@ -1,5 +1,7 @@
 # Air Fryer cheat sheet
 
+Table so I don't have to google and find the same "recipe" *every* time we cook the same thing.
+
 | Item | Temp |	Time | Flip | PreHeat |
 |-------------------------|-----|------|----|--------|
 | Meatballs | 380 | 10 | Y | Y |
