@@ -1,10 +1,11 @@
 # Air Fryer cheat sheet
 
-Table so I don't have to google and find the same "recipe" *every* time we cook the same thing.
+Table so I don't have to google and find the same "recipe" *every* time we cook the **same** thing.
+***
 
 | Item | Temp |	Time | Flip | PreHeat |
-|-------------------------|-----|------|----|--------|
-| Meatballs | 380 | 10 | Y | Y |
+|---------------------------|-----|------|----|--------|
+| Costco Meatballs | 380 | 10 | Y | Y |
 | Wings | 380 | 15 | Y | Y |
 | Bibigo bulgogi dumplings | 350 | 10-12 | Y | N |
-| Potato | 360 | 16-20 | Y | Y | Y |
+| Diced Potato | 360 | 16-20 | Y | Y | Y |
