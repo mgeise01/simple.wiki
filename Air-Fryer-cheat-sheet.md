@@ -3,9 +3,10 @@
 Table so I don't have to google and find the same "recipe" **every** time we cook the *same* thing.
 ***
 
-| Item | Temp |	Time | Flip | PreHeat |
+| Item | Temp(F) | Time | Flip | PreHeat |
 |---------------------------|-----|------|----|--------|
 | Costco Meatballs | 380 | 10 | Y | Y |
 | Wings | 380 | 15 | Y | Y |
 | Bibigo bulgogi dumplings | 350 | 10-12 | Y | N |
 | Diced Potato | 360 | 16-20 | Y | Y | Y |
+| Tater Tots | 400 | 10-12 | Y | Y |
