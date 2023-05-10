@@ -13,3 +13,4 @@ Table so I don't have to google and find the same "recipe" **every** time we coo
 | Chicken Breast (s) | 375 | 7 - 10 | Y | Y |
 | Chicken Breast (m) | 375 | 10 - 12 | Y | Y |
 | Chicken Breast (l) | 375 | 12 - 16 | Y | Y |
+| Salmon | 390 | 7 - 9 | N | Y |
