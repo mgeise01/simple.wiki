@@ -14,3 +14,4 @@ Table so I don't have to google and find the same "recipe" **every** time we coo
 | Chicken Breast (m) | 375 | 10 - 12 | Y | Y |
 | Chicken Breast (l) | 375 | 12 - 16 | Y | Y |
 | Salmon | 390 | 7 - 9 | N | Y |
+| Vietnamese Pork Chops | 400 | 12 | Y | Y |
